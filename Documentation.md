@@ -9,7 +9,11 @@ There are five main packages in Euphonium:
 3. Events
 4. Mixins
 5. Utilities
+
+
 ![Walk Test](Walk%20Test.gif)
+
+
 ![Packages](Packages.PNG)
 ###AI
 The AI package was the most difficult part of this project.
