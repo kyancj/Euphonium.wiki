@@ -37,8 +37,6 @@ and listening for the kill switch.
     }
 `
 
-The kill switch works by 
-
 ##How Euphonium Works
 Euphonium works by adding events to an event queue. These events are added to the queue by entering commands in the in-game
 command line. All events have a certain weight and the event controller executes specific events according
