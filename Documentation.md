@@ -121,3 +121,4 @@ register key binds by using the `KeyBindingHelper` class as seen below.
     }
 `
 ![Custom Key Bind](Custom%20Command.PNG)
+![meh](Walk%20Test.gif)
