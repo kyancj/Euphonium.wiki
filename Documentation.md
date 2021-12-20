@@ -59,9 +59,9 @@ Now that the virtual key has been assigned the 'w' key, all we have to do is act
 `KeyBinding.setKeyPressed(fakeKey, true);`
 
 The code above tricks the Minecraft game into thinking that the user pressed the 'w' key and will cause the
-player to move forward. Below is a video example of the code working in game.
+player to move forward. Below is the code working in game.
 
-[Example of virtual key touch](https://youtu.be/YFFNZ-IxyVY)
+![Walk Test](Walk%20Test.gif)
 
 ## Creating Custom Commands
 ![Entering Commands](2021-12-17_02.50.07.png)
@@ -121,4 +121,3 @@ register key binds by using the `KeyBindingHelper` class as seen below.
     }
 `
 ![Custom Key Bind](Custom%20Command.PNG)
-![meh](Walk%20Test.gif)
