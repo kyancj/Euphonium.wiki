@@ -30,20 +30,7 @@ has several responsibilities such as grabbing and un-grabbing the mouse, simulat
 all active events if the user presses the kill-switch (button),
 and add or remove commands to a command stack. As of now, the controller doesn't do much except simulating key touches
 and listening for the kill switch.
-`
 
-    // imports
-    
-    public class KeyRegister {
-        public static KeyBinding stop;
-        public static KeyBinding resume;
-        
-        public static void registerKeys() {
-            stop = KeyBindingHelper.registerKeyBinding(Stop.stop);
-            resume = KeyBindingHelper.registerKeyBinding(Resume.resume);
-	    }
-    }
-`
 ### Simulating keyboard touches
 Simulating key touches has been a difficult process due to the lack of documentation on all of the Minecraft sources.
 Fortunately, it is possible to simulate keystrokes through a virtual key using three libraries from the Minecraft game:
@@ -72,12 +59,11 @@ Now that the virtual key has been assigned the 'w' key, all we have to do is act
 `KeyBinding.setKeyPressed(fakeKey, true);`
 
 The code above tricks the Minecraft game into thinking that the user pressed the 'w' key and will cause the
-plauer to move forward. Below is a video example of the code working in game.
+player to move forward. Below is a video example of the code working in game.
 
 [Example of virtual key touch](https://youtu.be/YFFNZ-IxyVY)
 
 ## Creating Custom Commands
-***
 ![Entering Commands](2021-12-17_02.50.07.png)
 ***
 Commands are created by [Brigadier](https://github.com/Mojang/brigadier), a command parser and dispatcher written
@@ -103,3 +89,35 @@ In this instance, `ServerCommandSource` provides context and allows you to enter
 We see how registering the command works as a functional interface. First, the command is added, then
 an argument is defined by type, and finally it executes a function with the `ServerCommandSource` given as parameters.
 ***
+## Utilities
+### Adding Key Binds
+Key Binds are added first by defining a new type of `KeyBind`. In this example, I have defined a new key, `Stop`.
+
+`
+
+    KeyBinding stop = new KeyBinding("Stop",
+                    InputUtil.Type.KEYSYM,
+                    GLFW.GLFW_KEY_RIGHT_BRACKET,
+                    "Euphonium");
+`
+
+The `KeyBinding` class takes four parameters: `Key Name`, `Input Type`, `Key Code`, `Key Family Group Name`.
+
+As seen above, we create a new type of key called `Stop` that is activated by `]` and part of the `Euphonium` group.
+
+Finally, we have to register the new Key Bind to the game options. Luckily, Minecraft has a simple way to
+register key binds by using the `KeyBindingHelper` class as seen below.
+`
+
+    // imports
+    
+    public class KeyRegister {
+        public static KeyBinding stop;
+        public static KeyBinding resume;
+        
+        public static void registerKeys() {
+            stop = KeyBindingHelper.registerKeyBinding(Stop.stop);
+	    }
+    }
+`
+![Custom Key Bind](Custom%20Command.PNG)
