@@ -6,7 +6,7 @@ player position to the destination "target" block and move the player to each bl
 ## State Diagram
 Pathfinding:
 
-![EventDiagram](Pathfinding%20State%20Diagram.png)
+![EventDiagram](Pathfinding.png)
 
 Player Movement Handler:
 
