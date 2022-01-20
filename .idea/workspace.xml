@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="3c78fe86-0309-4deb-a326-660256f1352b" name="Default Changelist" comment="">
+    <list default="true" id="3c78fe86-0309-4deb-a326-660256f1352b" name="Default Changelist" comment="Pathfinding Algorithm">
+      <change afterPath="$PROJECT_DIR$/Pathfinding State Diagram.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Pathfound.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Pathfinding.md" beforeDir="false" afterPath="$PROJECT_DIR$/Pathfinding.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -13,11 +17,15 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProjectId" id="22XXPs2eRXC8HYwV83MkVoTKhLp" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent">
+    <property name="ASKED_ADD_EXTERNAL_FILES" value="true" />
     <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
     <property name="last_opened_file_path" value="$PROJECT_DIR$" />
   </component>
@@ -86,10 +94,18 @@
       <option name="project" value="LOCAL" />
       <updated>1642711144461</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="Pathfinding Algorithm">
+      <created>1642711184495</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1642711184495</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
     <MESSAGE value="Update 2" />
     <MESSAGE value="Simulating Player Movement added." />
     <MESSAGE value="Utilities added." />
@@ -101,10 +117,10 @@
       <screen x="0" y="0" width="1920" height="1080" />
     </state>
     <state x="709" y="342" key="#com.intellij.fileTypes.FileTypeChooser/0.0.1920.1080@0.0.1920.1080" timestamp="1639991003050" />
-    <state x="587" y="108" key="CommitChangelistDialog2" timestamp="1642711144120">
+    <state x="587" y="108" key="CommitChangelistDialog2" timestamp="1642711399474">
       <screen x="0" y="0" width="1920" height="1080" />
     </state>
-    <state x="587" y="108" key="CommitChangelistDialog2/0.0.1920.1080/1920.0.1920.1080/-1080.-836.1080.1920@0.0.1920.1080" timestamp="1642711144120" />
+    <state x="587" y="108" key="CommitChangelistDialog2/0.0.1920.1080/1920.0.1920.1080/-1080.-836.1080.1920@0.0.1920.1080" timestamp="1642711399474" />
     <state x="587" y="108" key="CommitChangelistDialog2/0.0.1920.1080@0.0.1920.1080" timestamp="1639993835396" />
     <state x="740" y="295" key="FileChooserDialogImpl" timestamp="1642710134348">
       <screen x="0" y="0" width="1920" height="1080" />
@@ -112,11 +128,15 @@
     <state x="-664" y="-312" key="FileChooserDialogImpl/0.0.1920.1080/1920.0.1920.1080/-1080.-836.1080.1920@-1080.-836.1080.1920" timestamp="1642275089224" />
     <state x="740" y="295" key="FileChooserDialogImpl/0.0.1920.1080/1920.0.1920.1080/-1080.-836.1080.1920@0.0.1920.1080" timestamp="1642710134348" />
     <state x="740" y="295" key="FileChooserDialogImpl/0.0.1920.1080@0.0.1920.1080" timestamp="1639994297547" />
-    <state x="552" y="273" key="Vcs.Push.Dialog.v2" timestamp="1642711146684">
+    <state x="552" y="273" key="Vcs.Push.Dialog.v2" timestamp="1642711186555">
       <screen x="0" y="0" width="1920" height="1080" />
     </state>
-    <state x="552" y="273" key="Vcs.Push.Dialog.v2/0.0.1920.1080/1920.0.1920.1080/-1080.-836.1080.1920@0.0.1920.1080" timestamp="1642711146684" />
+    <state x="552" y="273" key="Vcs.Push.Dialog.v2/0.0.1920.1080/1920.0.1920.1080/-1080.-836.1080.1920@0.0.1920.1080" timestamp="1642711186555" />
     <state x="552" y="273" key="Vcs.Push.Dialog.v2/0.0.1920.1080@0.0.1920.1080" timestamp="1639993838084" />
+    <state x="777" y="454" key="com.intellij.openapi.vcs.update.UpdateOrStatusOptionsDialogupdate-v2" timestamp="1642711383978">
+      <screen x="0" y="0" width="1920" height="1080" />
+    </state>
+    <state x="777" y="454" key="com.intellij.openapi.vcs.update.UpdateOrStatusOptionsDialogupdate-v2/0.0.1920.1080/1920.0.1920.1080/-1080.-836.1080.1920@0.0.1920.1080" timestamp="1642711383978" />
     <state x="0" y="0" width="1441" height="1066" key="dock-window-1" timestamp="1639993741034">
       <screen x="0" y="0" width="1920" height="1080" />
     </state>
