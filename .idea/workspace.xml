@@ -1,10 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="3c78fe86-0309-4deb-a326-660256f1352b" name="Default Changelist" comment="Utilities added.">
-      <change afterPath="$PROJECT_DIR$/Pathfinding.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="3c78fe86-0309-4deb-a326-660256f1352b" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/Pathfinding.md" beforeDir="false" afterPath="$PROJECT_DIR$/Pathfinding.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -74,24 +72,32 @@
       <option name="project" value="LOCAL" />
       <updated>1639993835849</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="Pathfinding Algorithm">
+      <created>1642711101757</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1642711101757</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Update 2" />
     <MESSAGE value="Simulating Player Movement added." />
     <MESSAGE value="Utilities added." />
-    <option name="LAST_COMMIT_MESSAGE" value="Utilities added." />
+    <MESSAGE value="Pathfinding Algorithm" />
+    <option name="LAST_COMMIT_MESSAGE" value="Pathfinding Algorithm" />
   </component>
   <component name="WindowStateProjectService">
     <state x="709" y="342" key="#com.intellij.fileTypes.FileTypeChooser" timestamp="1639991003050">
       <screen x="0" y="0" width="1920" height="1080" />
     </state>
     <state x="709" y="342" key="#com.intellij.fileTypes.FileTypeChooser/0.0.1920.1080@0.0.1920.1080" timestamp="1639991003050" />
-    <state x="587" y="108" key="CommitChangelistDialog2" timestamp="1642710954641">
+    <state x="587" y="108" key="CommitChangelistDialog2" timestamp="1642711101367">
       <screen x="0" y="0" width="1920" height="1080" />
     </state>
-    <state x="587" y="108" key="CommitChangelistDialog2/0.0.1920.1080/1920.0.1920.1080/-1080.-836.1080.1920@0.0.1920.1080" timestamp="1642710954641" />
+    <state x="587" y="108" key="CommitChangelistDialog2/0.0.1920.1080/1920.0.1920.1080/-1080.-836.1080.1920@0.0.1920.1080" timestamp="1642711101367" />
     <state x="587" y="108" key="CommitChangelistDialog2/0.0.1920.1080@0.0.1920.1080" timestamp="1639993835396" />
     <state x="740" y="295" key="FileChooserDialogImpl" timestamp="1642710134348">
       <screen x="0" y="0" width="1920" height="1080" />
@@ -99,9 +105,10 @@
     <state x="-664" y="-312" key="FileChooserDialogImpl/0.0.1920.1080/1920.0.1920.1080/-1080.-836.1080.1920@-1080.-836.1080.1920" timestamp="1642275089224" />
     <state x="740" y="295" key="FileChooserDialogImpl/0.0.1920.1080/1920.0.1920.1080/-1080.-836.1080.1920@0.0.1920.1080" timestamp="1642710134348" />
     <state x="740" y="295" key="FileChooserDialogImpl/0.0.1920.1080@0.0.1920.1080" timestamp="1639994297547" />
-    <state x="552" y="273" key="Vcs.Push.Dialog.v2" timestamp="1639993838084">
+    <state x="552" y="273" key="Vcs.Push.Dialog.v2" timestamp="1642711104414">
       <screen x="0" y="0" width="1920" height="1080" />
     </state>
+    <state x="552" y="273" key="Vcs.Push.Dialog.v2/0.0.1920.1080/1920.0.1920.1080/-1080.-836.1080.1920@0.0.1920.1080" timestamp="1642711104414" />
     <state x="552" y="273" key="Vcs.Push.Dialog.v2/0.0.1920.1080@0.0.1920.1080" timestamp="1639993838084" />
     <state x="0" y="0" width="1441" height="1066" key="dock-window-1" timestamp="1639993741034">
       <screen x="0" y="0" width="1920" height="1080" />
