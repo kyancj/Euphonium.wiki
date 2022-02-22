@@ -12,8 +12,5 @@ Player Movement Handler:
 
 ![Pathfound](Pathfound.png)
 
-## Issues
-Currently, the issue is moving a player from its current position to a target block. Right now, the goal is to make
-an arbitrary list of nodes and use it to test if the player can reach those nodes. The step after is to implement
-the A* algorithm and use the algorithm's results to produce a path for the player to walk on.
+Pathfinding works by feeding coordinates to the A* algorithm. The algorithm then provides the best possible path as a list of blocks, avoiding dangerous blocks, such as lava, gravel, and magma blocks. The player then moves from its current position to the next, checking if it has arrived at the next block before moving to the next block. An input handler controls the mouse and keyboard inputs, and eventually, I will add a feature that will "kill" this operation.
 
