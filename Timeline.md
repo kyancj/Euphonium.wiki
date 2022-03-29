@@ -12,12 +12,14 @@
 
 15 MAR 2022 – Implement Farming/Fishing method
 
-22 MAR 2022 – R&D Search and Attack method
+22 MAR 2022 – Blockfinder/Mining
 
-29 MAR 2022 – Implement search and attack with pathfinder
+29 MAR 2022 – Blockfinder/Mining
 
-05 APR 2022 – R&D Schematica schematic support
+01 APR 2022 - Soft deadline
 
-12 APR 2022 – Implement Schematica support to required methods
+05 APR 2022 – Blockfinder/Mining
 
-19 APR 2022 – Optimize code, update old documentation
+12 APR 2022 – Blockfinder/Mining
+
+19 APR 2022 – Blockfinder/Mining
